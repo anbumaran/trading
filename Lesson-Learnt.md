@@ -1,8 +1,8 @@
              Praise The LORD JESUS
+
 If any of you lacks wisdom, you should ask God, who gives generously to all without finding fault, and it will be given to you.  James 1:5
 
 Assess Spot Direction & Swing for direction pivot, Enter trade only if has TL BO &  close to BO point | SL + avoid if it is near RS | above 1:2 RR Target
-
 
 Warren Buffett:
 	•	Rule No. 1: Never lose money.
