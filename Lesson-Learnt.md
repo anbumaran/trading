@@ -18,7 +18,7 @@ Risk management based on W.Buffet advise:
 	•	If BO with HL - Swing Low b4 High in 3 min 
 	•	Re-Entry - 1 min TL BO, if TSL not hit
 	•	Re-Entry - 3 min TL BO, if Swing low TSL hit
-	•	Re-Entry - 3 min Solid Red Cd engulf, if Solid Green Cd Low SL hit
+	•	Re-Entry - 3 min Solid Red Cd engulf, if Solid Green Cd Low SL hit & Swing low TSL not hit
 
 Open Trade & Overnight Entry:
 
